@@ -8,4 +8,4 @@ Plug in the cable to your board. Follow the picture below
 Then open up Keil/GCC. You need to build the code using the software before you flash. Locate the buttons shown below and follow the order.
 ![Picture of Keil with highlighted buttons with ordering](picture URL)
 
-Once your board cycles the LED, it is done programming and you may disconnect it from the computer. Now you want to make the [enclosure](link to enclosure page) for your completed board.
+Once your board cycles the LED, it is done programming and you may disconnect it from the computer. Now you want to make the [enclosure](https://github.com/psu-epl/lid-button/wiki/Enclosure) for your completed board.
