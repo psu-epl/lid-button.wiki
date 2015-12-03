@@ -1,1 +1,1 @@
-Do we need this page?
+Describe the process to apply the solder with hints to make it easier
