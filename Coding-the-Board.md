@@ -1,4 +1,4 @@
-To program the board you will first need the [code](Link to code)
+To program the board you will first need the [code](https://raw.githubusercontent.com/psu-epl/lid-button/master/Code/main.c)
 
 There is one machine with the development board and Jegger link attached in the LID. You will need to use this machine to program your board.
 
