@@ -1,1 +1,1 @@
-The circuit board files were created using the free version of eagle cad(http://www.cadsoftusa.com/download-eagle/freeware/).
+The circuit board files were created using the free version of [Eagle Cad](http://www.cadsoftusa.com/download-eagle/freeware/).
