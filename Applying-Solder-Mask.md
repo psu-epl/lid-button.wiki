@@ -1,0 +1,1 @@
+Solder mask cover all copper areas of the board that you will no be soldering to.
