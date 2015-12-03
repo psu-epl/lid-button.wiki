@@ -1,1 +1,1 @@
-Where does it all start?
+The circuit board files were created using the free version of eagle cad(http://www.cadsoftusa.com/download-eagle/freeware/).
