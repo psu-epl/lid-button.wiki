@@ -4,4 +4,4 @@ Next you will set the temperature to %%Temp%% and run the profile. Remember to c
 
 When done with that you have to solder the battery clip on the backside of the chip. There are two posts on each side. I think we both know you can solder by this point...
 
-Now, on to [coding](link to coding page)!!
+Now, on to [coding](https://github.com/psu-epl/lid-button/wiki/Coding-the-Board)!!
