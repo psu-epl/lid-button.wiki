@@ -1,3 +1,3 @@
 The circuit board files were created using the free version of [Eagle Cad](http://www.cadsoftusa.com/download-eagle/freeware/). You can use [these files](https://github.com/psu-epl/lid-button/tree/master/Schematics%20%26%20Board%20Files). For board routing you will need 3 files with the .ger extension: toplayer, bottom layer, board outline and drills.xln. 
-----------------------------------------------------------------------------------------------------------------------------
+****************************************************************************************************************************
 To route the board you will use the LPKF. Please read the [tutorial](https://github.com/psu-epl/psu-epl.github.com/wiki/Sop) all the way thru before you start.
