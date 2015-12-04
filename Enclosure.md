@@ -1,1 +1,2 @@
-Enclosure
+To create the enclosure you will need to use the Ultimaker 3D Printer. There is no wiki for this machine yet but it is fairly easy to use. 
+Go to the computer next to the 3D printer and import the .stl file that can be found [here]
