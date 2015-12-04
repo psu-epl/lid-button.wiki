@@ -1,1 +1,1 @@
-The circuit board files were created using the free version of [Eagle Cad](http://www.cadsoftusa.com/download-eagle/freeware/). You can use [these files]
+The circuit board files were created using the free version of [Eagle Cad](http://www.cadsoftusa.com/download-eagle/freeware/). You can use [these files](https://github.com/psu-epl/lid-button/tree/master/Schematics%20%26%20Board%20Files).
