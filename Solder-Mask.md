@@ -1,7 +1,7 @@
 Using the laser cutter you will create a stencil out of wax paper.
 
-First you need to familiazr yourself with the [laser cutter](link to laser cutter)
+First you need to familiarize yourself with the [laser cutter](link to laser cutter)
 
 This is the file you need to use in the program for this board [Link](link to laser cutter file)
 
-You need to cut it out and get ready for [solder paste](link to solder paste)
+You need to cut it out and get ready for [solder paste](https://github.com/psu-epl/lid-button/wiki/Solder-Paste-Prep)
