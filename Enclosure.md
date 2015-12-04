@@ -1,4 +1,4 @@
-
+![Picture of enclosure](picture URL)
 
 To create the enclosure you will need to use the Ultimaker 3D Printer. 
 
