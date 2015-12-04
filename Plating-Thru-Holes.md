@@ -4,3 +4,5 @@ Look up the SOP for the plating tank here:
 https://github.com/psu-epl/psu-epl.github.com/wiki/LPKF-MiniContac-RS-Plating-Tank
 
 Follow the instructions VERY CAREFULLY. 
+
+The only thing I have to add to the instructions is to be very thorough when you squeegee off the activator. make sure you get most of it off or the plating will be uneven.
