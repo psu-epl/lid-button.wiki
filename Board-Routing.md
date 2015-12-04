@@ -13,9 +13,8 @@ the software, right click on the design and click placement. Then fill in the fi
 
 The software will have the LPKF drill all the holes, vias, and fiducials and then it will stop and tell you to pull the substrate off and start the plating process.
 
-Skip to the plating process section of this document and then return to this step.
+Skip to the [plating process](https://github.com/psu-epl/lid-button/wiki/Plating-Thru-Holes) section of this wiki and then return to this step.
 
 After the plating is complete try to place the board back onto the base of the LPKF in nearly the same position as it was before. The LPKF will try to find the fiducials automatically…..it may be successful it may not. After it has tried several times it will ask you to find it manually. Use the arrow buttons on the screen in the top left to move the camera around until it finds the fiducial. If you need help you can use the circle with the arrows template that is actually for the A406 and is usually near that machine or on top of the drill bits. Once all the fiducials are found the LPKF will route the rest of the board. It starts will the bottom layer first, then it will ask you to flip it. When you flip it you will have to locate the fiducials again and then it will route the top of the board and cut out the board outlines. 
 
 This process is the most time consuming of the entire project. Routing the board and plating the holes takes approximately 4 hours total. You will need to be in the lab for the entire time. 
-
