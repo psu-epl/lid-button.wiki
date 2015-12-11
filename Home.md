@@ -16,3 +16,7 @@ This project includes all of the files you will need to create the project from 
 ![](https://github.com/psu-epl/lid-button/blob/master/Pictures/Schematic.tiff)
 
 Schematic
+
+![](https://github.com/psu-epl/lid-button/blob/master/Pictures/Board.jpg)
+
+Board Layout
