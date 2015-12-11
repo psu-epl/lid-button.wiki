@@ -13,7 +13,7 @@ The button has a NRF51822 micro controller that also has a 2.4 GHz radio. The bu
 
 This project includes all of the files you will need to create the project from scratch. Once you get familiar with it or if you want a more advanced experience please feel free to make modifications to your project.
 
-![](https://github.com/psu-epl/lid-button/blob/master/Pictures/Schematic.tiff)
+![](https://github.com/psu-epl/lid-button/blob/master/Pictures/Schematic.jpg)
 
 Schematic
 
