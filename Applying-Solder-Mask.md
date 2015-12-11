@@ -1,4 +1,4 @@
-![picture of solder mask](https://github.com/psu-epl/lid-button/blob/master/Pictures/SodlerMask.jpg)
+![picture of solder mask](https://github.com/psu-epl/lid-button/blob/master/Pictures/SolderMask.jpg)
 
 Solder mask covers all copper areas of the board that you will no be soldering to in order to prevent shorts when you solder parts to the board. It also protects the ground planes from touching items not on the board. 
 
