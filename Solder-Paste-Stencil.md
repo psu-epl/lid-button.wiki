@@ -1,6 +1,6 @@
 Using the laser cutter you will create a stencil out of wax paper.
 
-First you need to familiarize yourself with the [laser cutter](link to laser cutter)
+First you need to familiarize yourself with the [laser cutter](https://github.com/psu-epl/psu-epl.github.com/wiki/Lasercutter)
 
 This is the file you need to create the stencil [Link](https://github.com/psu-epl/lid-button/tree/master/Stencil%20Files)
 
