@@ -1,3 +1,3 @@
-Using your stencil you just made, we are going to screen the board to apply solder paste. The best way to do this is by fitting the board on a piece of plastic that is similar height and use tape to hold the stencil on top of it. Then get the solder paste out of the refrigerator and %%What is the flat tool called?!?%% to gently wipe solder paste across the stencil filling in the holes on the chip. 
+Using your stencil you just made, we are going to screen the board to apply solder paste. The best way to do this is by fitting the board on a piece of plastic that is similar height and use tape to hold the stencil on top of it. Then get the solder paste out of the refrigerator and the metal squeegee to gently wipe solder paste across the stencil filling in the holes on the chip. 
   
 Next you will remove the stencil carefully and throw it away. You are now ready to [stuff the board](https://github.com/psu-epl/lid-button/wiki/Stuffing-the-Board)
