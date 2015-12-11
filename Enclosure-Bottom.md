@@ -10,3 +10,5 @@ In the toolbar at the bottom click the blue C to open up the Cura software. Clic
 Take the SD card out of the Ulitmaker and put it into the slot in the computer. Choose file>save model and save it to the SD card.
 
 Put the SD card back into the Ultimaker. Clean the plate off with the scraper then use a Kimtech wipe and some alcohol to clean it again. Use the click wheel to navigate to print. Push it. Then navigate to your design file and push it again. The plate will heat up and then it will start printing. When it stops printing do no remove the design right away. Allow it to cool first, then remove it. 
+
+Now you can move on to the [last step](https://github.com/psu-epl/lid-button/wiki/Enclosure-Top)
