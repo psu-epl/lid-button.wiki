@@ -1,7 +1,8 @@
 Stuffing (not Thanksgiving Stuffing)
 
 Now you will need to get the following parts:
-![pic of bum](url)
+
+![pic](https://github.com/psu-epl/lid-button/blob/master/Pictures/PicBillMaterials.jpg)
 
 Here is a link to the [bill of materials](https://github.com/psu-epl/lid-button/blob/master/Pictures/PicBillMaterials.jpg)
 
