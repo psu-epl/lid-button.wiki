@@ -6,4 +6,4 @@ The idea is to have a name badge that communicates with other badges. We used th
 
 We both like red, get over it.
 
-![Pic of Kris and Brandon](pic link)
+![Pic of Kris and Brandon](https://github.com/psu-epl/lid-button/blob/master/Pictures/Us.jpg)
