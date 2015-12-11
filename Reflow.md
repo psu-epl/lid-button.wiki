@@ -1,4 +1,4 @@
-Read the wiki for the [reflow oven](link to reflow oven) first!!
+Read the wiki for the [reflow oven](https://github.com/psu-epl/psu-epl.github.com/wiki/Torch-T200N-Reflow-Oven) first!!
 
 Go to the computer next to the reflow over and run the profile that is on the desktop. Remember to check that your micro controller is straight and on a flat surface before put in the oven.
 
