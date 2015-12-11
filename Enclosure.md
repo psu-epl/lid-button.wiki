@@ -1,4 +1,4 @@
-![Picture of enclosure](picture URL)
+![Picture of enclosure](https://github.com/psu-epl/lid-button/blob/master/Pictures/HexCaseTop.jpg) ![](url)
 
 To create the enclosure you will need to use the Ultimaker 3D Printer. 
 
