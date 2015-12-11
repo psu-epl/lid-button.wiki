@@ -1,0 +1,3 @@
+![](url)
+
+Top create the enclosure top you will need to use the laser cutter again. Go to the computer next to the laser cutter and open the .svg file [located here](). Use the Inkscape program to open it. Then click file>print and choose the Full Spectrum Print Engine. Place a 1/16" piece of acrylic on the base plate, align the laser and hit the Play button.
