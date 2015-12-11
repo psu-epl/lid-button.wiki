@@ -1,7 +1,7 @@
 Now that everything is attached to the board, you need to program the microcontroller instead of having it cycle through no ops. The central PC in the LID has both the software and hardware needed to program your board. There is a debug board connected to this PC with a cable that fits your debug pins on the LID Button. You will need this in order to communicate with your LID Button from the computer.
 
 Start off by connecting your board to the programmer by inserting the cable into the debug pins on the board. You will also need to confirm that the programmer is turned on by flipping the switch located on the board. Your LID Button also needs to have power. You can either power the device from the programming board, an external supply, or from a battery.
-![Picture of cable](picture URL)
+![Picture of cable](https://github.com/psu-epl/lid-button/blob/master/Pictures/PluggedInBoard.jpg)
 
 We will be using Kiel, an open source compiler and programmer for this task. Open Kiel from the desktop.
 
