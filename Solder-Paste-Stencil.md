@@ -6,6 +6,9 @@ First you need to familiarize yourself with the [laser cutter](https://github.co
 
 Once you have everything setup on the laser cutter, you will be using this file to print to the laser cutter. [Link](https://github.com/psu-epl/lid-button/tree/master/Stencil%20Files)
 
+Your stencil should look like this:
+![Paste Stencil](Paste stencil)
+
 After printing, you will need to cut out the stencil from the roll.
 
 Once this is done, you are ready to move on to [solder paste](https://github.com/psu-epl/lid-button/wiki/Solder-Paste-Prep)
