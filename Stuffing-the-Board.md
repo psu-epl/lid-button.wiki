@@ -4,7 +4,7 @@ Now you will need to get the following parts:
 
 ![pic](https://github.com/psu-epl/lid-button/blob/master/Pictures/PicBillMaterials.jpg)
 
-Here is a link to the [bill of materials](https://github.com/psu-epl/lid-button/blob/master/Documentation/nrf51822-button.xlsx)
+Here is a link to the [bill of materials](https://github.com/psu-epl/lid-button/tree/master/Documentation)
 
 Using tweezers and/or the microscope, place the components in the corresponding spot. I advise to place the micro controller first as it is a large chip with many connections. One of the biggest failures on these chips is a connection failure on the micro controller.
 
